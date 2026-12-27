@@ -4,24 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nexus Services</title>
-  <link rel="stylesheet" href="main.css">
-  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="/static/main.css">
+  <link rel="stylesheet" href="/static/services.css">
 </head>
 <body>
   
   <header>
     <div class="logo">
       <span>
-        <img src="logo.png" alt="Nexus Logo">
+        <img src="/static/logo.png" alt="Nexus Logo">
       </span>
       <h1>The Nexus Hotel And Suites</h1>
     </div>
     <div >
       <nav class="navs">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="properties.html">Properties</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/properties">Properties</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/contact">Contact Us</a></li>
       
       </nav> 
     </div>
@@ -29,7 +29,7 @@
 
   <main>
     <div class="services">
-      <img src="service_photo_1.jpg" alt="Hotel Image">
+      <img src="/static/service_photo_1.jpg" alt="Hotel Image">
 
       <p>Welcome to Nexus Hotel & Suites Where comfort meets elegance. Designed for the modern traveler, we bring together effortless connectivity, refined comfort, and dedicated hospitality so you can focus on what matters most</p>
     </div>
@@ -58,11 +58,13 @@
         <h2>5. Spa, Fitness - Wellness Center</h2>
         <p>Dedicated relaxation and health facilities featuring a fully equipped gym, massage therapy, sauna, and wellness treatments to help guests unwind and stay active during their stay.</p>
       </section>
-      <div class="recomendation">
-        <label>Your Recommendation To Nexus Hotel And Suites:</label>
-        <input type="textarea" name="recomendation" id="recomendation" placeholder="Write your message here">
-        <button>Submit</button>
-      </div>
+<form id="recommendation-form" class="recomendation">
+  <label for="recomendation">Your Recommendation To Nexus Hotel And Suites:</label>
+  <input type="text" name="recomendation" id="recomendation" placeholder="Write your message here" required>
+  <button type="submit">Submit</button>
+  <p id="recommendation-status"></p>
+</form>
+
     </div>
   </main>
 
@@ -71,5 +73,6 @@
       <p>&copy; 2026 Nexus Hotel & Suites. All rights reserved.</p>
     </div>
   </footer>
+  <script src="/static/script.js" defer></script>
 </body>
 </html>

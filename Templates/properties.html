@@ -4,33 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nexus Hotel & Suites | Properties</title>
-  <link rel="stylesheet" href="main.css">
-  <link rel="stylesheet" href="properties.css">
+  <link rel="stylesheet" href="/static/main.css">
+  <link rel="stylesheet" href="/static/properties.css">
 </head>
 <body>
   <header>
     <div class="logo">
-      <span><img src="logo.png" alt="Nexus Hotel and Suites logo"></span>
+      <span><img src="/static/logo.png" alt="Nexus Hotel and Suites logo"></span>
       <h1>The Nexus Hotel And Suites</h1>
     </div>
     <div>
       <nav class="navs" aria-label="Main navigation">
-        <li><a href="Index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/contact">Contact Us</a></li>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="properties-hero">
-      <img src="photo1.jpg" alt="Nexus Hotel and Suites exterior">
+      <img src="/static/photo1.jpg" alt="Nexus Hotel and Suites exterior">
       <div class="hero-copy">
         <p class="eyebrow">Stay at Nexus</p>
         <h2>Spaces designed for comfort, connection and memorable stays</h2>
         <p>Choose from thoughtfully furnished rooms and spacious suites, each created to give business and leisure guests a peaceful place to rest and recharge.</p>
-        <a class="booking-link" href="contact.html">Inquire About a Stay</a>
+        <a class="booking-link" href="/contact">Inquire About a Stay</a>
       </div>
     </section>
 
@@ -42,7 +42,7 @@
       </div>
       <div class="property-grid">
         <article class="property-card">
-          <img src="photo2.jpg" alt="Deluxe room at Nexus Hotel and Suites">
+          <img src="/static/photo2.jpg" alt="Deluxe room at Nexus Hotel and Suites">
           <div class="card-content">
             <h3>Deluxe Room</h3>
             <p>A welcoming room for solo travelers and couples, with comfortable furnishings and everything needed for a relaxing stay.</p>
@@ -50,7 +50,7 @@
           </div>
         </article>
         <article class="property-card">
-          <img src="photo3.jpg" alt="Executive room at Nexus Hotel and Suites">
+          <img src="/static/photo3.jpg" alt="Executive room at Nexus Hotel and Suites">
           <div class="card-content">
             <h3>Executive Room</h3>
             <p>Extra space and practical work-friendly features make this room ideal for productive business trips.</p>
@@ -58,7 +58,7 @@
           </div>
         </article>
         <article class="property-card">
-          <img src="photo5.jpg" alt="Nexus executive suite">
+          <img src="/static/photo5.jpg" alt="Nexus executive suite">
           <div class="card-content">
             <h3>Executive Suite</h3>
             <p>A refined suite with a separate living area, generous amenities and a calm atmosphere for extended stays.</p>
@@ -66,7 +66,7 @@
           </div>
         </article>
         <article class="property-card">
-          <img src="photo4.jpg" alt="Nexus family suite">
+          <img src="/static/photo4.jpg" alt="Nexus family suite">
           <div class="card-content">
             <h3>Family Suite</h3>
             <p>Flexible space for families and small groups, combining comfort, privacy and convenient in-room features.</p>
@@ -87,20 +87,55 @@
         <article><h3>Wellness</h3><p>Unwind with fitness, spa and wellness facilities during your stay.</p></article>
         <article><h3>Guest Care</h3><p>Our team is ready to assist with requests and make every visit effortless.</p></article>
       </div>
+      
     </section>
+    <section id="booking-section" class="property-section" style="background: #fff; padding: 25px; border-radius: 18px; border: 2px solid #000;">
+  <div class="section-heading">
+    <p class="eyebrow">Reservations</p>
+    <h2>Book Your Stay</h2>
+  </div>
+
+  <form id="booking-form" style="display: grid; gap: 14px; max-width: 600px; margin: 0 auto;">
+    <input type="text" name="guest_name" placeholder="Full Name" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+    <input type="email" name="email" placeholder="Email Address" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+    <input type="tel" name="phone" placeholder="Phone Number" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+    
+    <select name="property_name" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+      <option value="">-- Select Suite or Property --</option>
+      <option value="Executive Business Suite">Executive Business Suite</option>
+      <option value="Deluxe King Room">Deluxe King Room</option>
+      <option value="Presidential Penthouse">Presidential Penthouse</option>
+      <option value="Nexus Garden Villa">Nexus Garden Villa</option>
+    </select>
+
+    <label><strong>Check-in Date:</strong></label>
+    <input type="date" name="check_in" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+
+    <label><strong>Check-out Date:</strong></label>
+    <input type="date" name="check_out" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+
+    <input type="number" name="guests" min="1" max="10" placeholder="Number of Guests" required style="padding: 10px; border: 2px solid #000; border-radius: 8px; font-size: 16px;">
+
+    <button type="submit" class="booking-link" style="border: none; cursor: pointer; font-size: 18px;">Confirm Booking</button>
+    <p id="booking-status" style="font-weight: bold; text-align: center;"></p>
+  </form>
+</section>
 
     <section class="gallery-section" aria-labelledby="gallery-heading">
       <h2 id="gallery-heading">Explore Nexus</h2>
       <div class="property-gallery">
-        <img src="Ex1.jpg" alt="Nexus Hotel lounge">
-        <img src="nexus img6.jpg" alt="Nexus Hotel interior">
-        <img src="Ex2.jpg" alt="Entrance gate at Nexus Hotel and Suites">
+        <img src="/static/Ex1.jpg" alt="Nexus Hotel lounge">
+        <img src="/static/nexus img6.jpg" alt="Nexus Hotel interior">
+        <img src="/static/Ex2.jpg" alt="Entrance gate at Nexus Hotel and Suites">
       </div>
     </section>
+    
   </main>
 
   <footer>
     <div class="foot"><p>&copy; 2026 Nexus Hotel & Suites. All rights reserved.</p></div>
   </footer>
+  <script src="/static/script.js"></script> 
 </body>
+  
 </html>

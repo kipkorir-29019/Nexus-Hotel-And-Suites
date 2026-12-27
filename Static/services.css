@@ -2,17 +2,17 @@
 /*======= Mobile layout For service.html web-page======= */
 
 .services {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  max-width: 1100px;
-  margin: 0 auto;
-}
+      display: flex;
+      flex-direction: column;
+      transition: flex-direction 0.3s ease-in-out;
+    }
 
 .services img {
-  width: 96%;
-  max-width: 450px;
-  height: auto;
+
+  width: 70%;
+  max-width: 90%;
+  object-fit: cover;
+  height: 300px;
   border-radius: 15px;
   border: 2px solid black;
   margin: 15px auto 5px auto;
@@ -89,27 +89,25 @@
 
 
 /* ================= LAPTOP & DESKTOP SCREEN for services.html================= */
-@media (min-width: 1280px) {
-
+@media (min-width: 980px) {
   .services {
-    display: flex;
-    flex-direction: row;
-    align-items: normal;
-    max-width: 70%;
-    margin: 0 auto;
+    flex-direction: row; 
+    width: 80%;
+    min-width: 90%;
   }
 
   .services img {
-    width: 1000px auto;
-    max-width: 450px;
-    height: auto;
+    width: 50%;
+    max-width: 90%;
+    object-fit: cover;
+    height: 300px;
     border-radius: 15px;
     border: 2px solid black;
-    margin: 15px auto 5px -100px;
+    margin: 15px auto 5px auto;
   }
 
   .services p {
-    font-size: 34px;
+    font-size: 30px;
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     color: rgb(60, 29, 55);
     font-style: italic;
@@ -117,6 +115,8 @@
     padding: 5px;
     text-align: center;
   }
+}
+@media (min-width: 1280px) {
   .services-offered {
     width: 70%;
     max-width: 100%;
