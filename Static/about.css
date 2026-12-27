@@ -1,0 +1,280 @@
+
+
+/* ================= Mobile Layout for about.html================= */
+.intro {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.intro h1 {
+  font-size: 20px;
+  font-style: italic;
+  color: rgb(2, 44, 108);
+}
+.intro img {
+  width: 200px;
+  height: 190px;
+  border-radius: 15px;
+}
+.mission {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.mission > div {
+  padding: 2px;
+  background-color: rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+}
+.mission h2 {
+  color: rgb(199, 13, 13);
+  font-family: "Times New Roman", Times, serif;
+  margin: 5px;
+}
+.mission p {
+  color: rgb(0, 0, 0);
+  font-size: 17px;
+}
+.core h2 {
+  color: rgb(199, 13, 13);
+  font-family: "Times New Roman", Times, serif;
+  margin: 15px 0px 5px 0px;
+}
+.core h3 {
+  color: rgb(99, 14, 237);
+  font-size: 22px;
+}
+.core p {
+  color: black;
+  font-size: 20px;
+}
+.choose_us {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+.choose_us h1 {
+  color: rgb(159, 105, 13);
+  font-family: "Times New Roman", Times, serif;
+  margin: 15px 0px 5px 0px;
+  font-weight: bold;
+  font-style: italic;
+}
+.choose_us p {
+  font-size: 20px;
+  font-weight: bold;
+}
+.choose_us li {
+  list-style: none;
+  margin-left: 25px;
+  font-size: 17px;
+}
+.gallery {
+  margin: 10px;
+  font-size: 20px;
+  color: rgb(5, 5, 5);
+  font-style: bold;
+  text-decoration: underline;
+}
+.nexus_images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+.nexus_images img {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  transition:
+    filter 250ms ease,
+    transform 250ms ease;
+}
+
+.nexus_images:hover img:not(:hover) {
+  filter: blur(4px);
+}
+
+.nexus_images:focus-within img:not(:focus) {
+  filter: blur(4px);
+}
+
+.nexus_images img:hover,
+.nexus_images img:focus,
+.nexus_images img:active {
+  z-index: 1;
+  transform: scale(1.1);
+}
+
+/* ================= LAPTOP & DESKTOP SCREEN for about.html================= */
+@media (min-width: 1000px) {
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+
+  .intro {
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 0;
+  }
+
+  .intro h1 {
+    flex: 1;
+    font-size: clamp(24px, 2.5vw, 36px);
+  }
+
+  .intro img {
+    width: 42%;
+    height: 360px;
+    object-fit: cover;
+  }
+
+  .core,
+  .choose_us,
+  .nexus_images {
+    width: 100%;
+  }
+
+  .mission {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+
+  .mission > div {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border-radius: 12px;
+  }
+
+  .mission p,
+  .core p {
+    font-size: 18px;
+  }
+
+  .nexus_images {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 0;
+  }
+
+  .nexus_images img {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition:
+      filter 250ms ease,
+      transform 250ms ease;
+  }
+
+  .nexus_images:hover img:not(:hover) {
+    filter: blur(4px);
+  }
+
+  .nexus_images:focus-within img:not(:focus) {
+    filter: blur(4px);
+  }
+
+  .nexus_images img:hover,
+  .nexus_images img:focus,
+  .nexus_images img:active {
+    z-index: 1;
+    transform: scale(1.5);
+  }
+
+  .gallery {
+    margin: 0;
+    font-weight: bold;
+  }
+}
+
+/* Contact.html styling */
+
+.message_us{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: left;
+}
+.message_us input{
+  width: 70%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.message_us label{
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 0%;
+}
+.message_us textarea{
+  width: 90%;
+  height: 150px;
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #070505;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.message_us button{
+  width: 150px;
+  height: 80px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid rgb(244, 8, 240);
+  background-color: rgb(131, 158, 89);
+  color: rgb(43, 29, 32);
+  font-size: 23px;
+  cursor: pointer;
+}
+.contact{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 6px 0px 10% 5px;
+}
+.contact h1{
+  font-size: 28px;
+  font-weight: bold;
+  color: rgb(189, 2, 241);
+}
+.details{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 20px;
+}
+.one{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+.one label{
+  font-weight: bold;
+  font-size: 25px;
+  color: rgb(7, 30, 29);
+}
+.one p{
+  font-size: 19px;
+  color: rgb(0, 0, 0);
+}
+hr{
+  background-color: rgb(0, 0, 0);
+  width: 110%;
+  height: 5px;
+  margin: 10px 0px 10px -10px;
+}

@@ -1,0 +1,42 @@
+.properties-hero { max-width: 1100px; margin: 10px auto 35px; display: flex; flex-direction: column; gap: 18px; background: #fff; border-radius: 18px; overflow: hidden; border: 2px solid #000; }
+.properties-hero > img { width: 100%; height: 260px; object-fit: cover; }
+.hero-copy { padding: 22px; }
+.eyebrow { color: #9d5555; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; }
+.hero-copy h2, .section-heading h2, .hotel-experience h2, .gallery-section h2 { color: rgb(11, 109, 48); margin-bottom: 12px; }
+.hero-copy p, .section-heading > p:last-child, .property-card p, .experience-grid p { line-height: 1.55; }
+.booking-link { display: inline-block; margin-top: 18px; padding: 11px 16px; border-radius: 8px; background: #9d5555; color: #f4f400; font-weight: bold; text-decoration: none; }
+.property-section, .hotel-experience, .gallery-section { max-width: 1100px; width: 94%; margin: 35px auto; }
+.section-heading { text-align: center; margin-bottom: 22px; }
+.property-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.property-card { background: #fff; border: 2px solid #000; border-radius: 14px; overflow: hidden; }
+.property-card > img { width: 100%; height: 230px; object-fit: cover; }
+.card-content { padding: 18px; }
+.card-content h3, .experience-grid h3 { color: brown; margin-bottom: 8px; }
+.card-content ul { display: grid; gap: 5px; margin: 14px 0 0 20px; }
+.hotel-experience { background: rgb(157, 85, 85); color: #fff; border-radius: 18px; padding: 24px; }
+.hotel-experience h2 { color: #f4f400; }
+.hotel-experience .eyebrow { color: #fff; }
+.experience-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 20px; }
+.experience-grid article { background: rgba(255,255,255,.12); border-radius: 10px; padding: 16px; }
+.experience-grid h3 { color: #f4f400; }
+.gallery-section h2 { text-align: center; }
+.property-gallery { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.property-gallery img { width: 100%; height: 220px; object-fit: cover; border: 2px solid #000; border-radius: 12px; }
+@media (min-width: 768px) {
+  .property-grid { grid-template-columns: repeat(2, 1fr); }
+  .experience-grid, .property-gallery { grid-template-columns: repeat(2, 1fr); }
+  .properties-hero { flex-direction: row; }
+  .properties-hero > img { width: 52%; height: auto; }
+  .hero-copy { width: 48%; }
+}
+@media (min-width: 1280px) {
+  .properties-hero { min-height: 460px; }
+  .properties-hero > img { height: 460px; }
+  .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 45px; }
+  .hero-copy h2, .section-heading h2, .hotel-experience h2, .gallery-section h2 { font-size: 42px; }
+  .hero-copy p, .property-card p, .experience-grid p { font-size: 20px; }
+  .property-card > img { height: 300px; }
+  .experience-grid { grid-template-columns: repeat(4, 1fr); }
+  .property-gallery { grid-template-columns: repeat(3, 1fr); }
+  .property-gallery img { height: 280px; }
+}

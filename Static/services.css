@@ -1,0 +1,184 @@
+
+/*======= Mobile layout For service.html web-page======= */
+
+.services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.services img {
+  width: 96%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 15px;
+  border: 2px solid black;
+  margin: 15px auto 5px auto;
+}
+
+.services p {
+  font-size: 22px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(60, 29, 55);
+  font-style: italic;
+  margin: 5px;
+  padding: 5px;
+  text-align: center;
+}
+.services-offered {
+  display: flex;
+  flex-direction: column;
+}
+
+.services-offered h1 {
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(44, 101, 185);
+  font-weight: bold;
+  font-style: italic;
+}
+.services-offered > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 5px 0px 0px 50px;
+}
+.services-offered h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 18px;
+  margin: 8px;
+  color: brown;
+}
+.recomendation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.recomendation label {
+  margin: 10px 0px 0px -5px;
+  font-size: 20px;
+  color: rgb(88, 14, 236);
+}
+.recomendation input {
+  display: flex;
+  width: 100%;
+  height: 100px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 2px solid rgb(0, 0, 0);
+  font-size: 17px;
+}
+.recomendation button {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100px;
+  height: 40px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 2px solid rgb(0, 0, 0);
+  font-size: 22px;
+  background-color: rgb(131, 158, 89);
+}
+
+
+/* ================= LAPTOP & DESKTOP SCREEN for services.html================= */
+@media (min-width: 1280px) {
+
+  .services {
+    display: flex;
+    flex-direction: row;
+    align-items: normal;
+    max-width: 70%;
+    margin: 0 auto;
+  }
+
+  .services img {
+    width: 1000px auto;
+    max-width: 450px;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid black;
+    margin: 15px auto 5px -100px;
+  }
+
+  .services p {
+    font-size: 34px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(60, 29, 55);
+    font-style: italic;
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+  }
+  .services-offered {
+    width: 70%;
+    max-width: 100%;
+    margin: 15px auto 5px auto;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .services-offered h1 {
+    font-size: 16px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(44, 101, 185);
+    font-weight: bold;
+    font-style: italic;
+  }
+  .services-offered > ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-left: 20px;
+    padding: 5px 0px 0px 50px;
+  }
+  .services-offered h2 {
+    display: flex;
+    align-items: normal;
+    margin-left: 10px;
+    font-size: 18px;
+    color: brown;
+  }
+
+  .recomendation {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .recomendation label {
+    display: flex;
+    margin: 10px 0px 0px -480px;
+    font-size: 20px;
+    color: rgb(88, 14, 236);
+  }
+  .recomendation input {
+    display: flex;
+    width: 100%;
+    height: 100px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid rgb(0, 0, 0);
+    font-size: 17px;
+  }
+  .recomendation button {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid rgb(0, 0, 0);
+    font-size: 22px;
+    background-color: rgb(131, 158, 89);
+  }
+}
